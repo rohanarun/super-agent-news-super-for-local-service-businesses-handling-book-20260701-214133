@@ -1,0 +1,32 @@
+{
+  "citations": [
+    "[blog.google](https://blog.google)",
+    "[Memeburn](https://memeburn.com)",
+    "[ALM Corp](https://www.alm.com)",
+    "[Time Magazine](https://time.com)",
+    "[Dark Reading](https://www.darkreading.com)",
+    "[Security Affairs](https://securityaffairs.com)",
+    "[Business Wire](https://www.businesswire.com)",
+    "[Fast Company](https://www.fastcompany.com)",
+    "[ACHR News](https://www.achrnews.com)",
+    "[vendasta.com](https://www.vendasta.com)",
+    "[investor.thryv.com](https://investor.thryv.com)"
+  ],
+  "design_plan": "rng=42; AIDA=pass; hero_lines=2.4; bento_density=grid-auto-flow:dense; labels_checked=pass; button_contrast=pass",
+  "generated_at": "2026-07-01T21:41:39.918393+00:00",
+  "headline": "Super for local service businesses handling bookings, quotes, and customer replies",
+  "site_brief": {
+    "audience": "local service businesses handling bookings, quotes, and customer replies",
+    "goal": "Create a conversion-focused landing page for this audience. Tie current market evidence to pain points, then show how Super can operate apps and reuse a computer-use cache for repeated work.",
+    "kind": "niche_landing",
+    "queries": [
+      "local service businesses handling bookings, quotes, and customer replies AI assistant",
+      "local service businesses handling bookings, quotes, and customer replies personal AI agent",
+      "computer use AI agent",
+      "AI workflow automation"
+    ],
+    "slug": "super-for-local-service-businesses-handling-bookings-quote",
+    "title": "Super for local service businesses handling bookings, quotes, and customer replies"
+  },
+  "summary": "A conversion\u2011focused niche landing page showing how Super\u2019s personal AI agents operate real apps to handle bookings, quotes, and customer replies \u2014 with a reusable computer\u2011use cache that makes repeated workflows faster and cheaper over time."
+}
